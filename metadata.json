@@ -1,0 +1,6 @@
+{
+  "name": "LifeLink – Blood & Organ Donor Network",
+  "description": "Community healthcare platform connecting rural villages, Gram Panchayats, and towns in India with nearby blood donors, emergency blood requests, and official NOTTO organ donation awareness.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
